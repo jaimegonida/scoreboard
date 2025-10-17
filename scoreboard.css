@@ -1,0 +1,64 @@
+body {
+    text-align: center;
+    font-family: Technology, Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    color: whitesmoke;
+}
+
+@font-face {
+    font-family: Technology;
+    src: url("assets/fonts/Technology.ttf");
+}
+
+#container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 600px;
+    height: 320px;
+    background: rgb(28, 28, 87);
+    border: 5px solid white;
+    border-radius: 20px;   
+    
+}
+
+.team {
+    height: 330px;
+
+}
+
+
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 45px;
+    margin: 30px auto 10px;
+}
+
+button {
+    margin-top: 25px;
+    height: 40px;
+    width: 40px;
+    border-radius: 5px;
+    border: 1px solid whitesmoke;
+    background: transparent;
+    font-family: Technology, Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    color: whitesmoke;
+}
+
+.score {
+    background: black;
+    color: rgb(231, 71, 71);
+    margin: 0px;
+    border-radius: 10px;
+    width: 170px;
+    height: 120px;
+    
+    
+}
+
+h2 {
+    font-size: 110px;
+    margin: 0px auto;
+    
+}

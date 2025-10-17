@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="scoreboard.css">
+    </head>
+    <body>
+        <div id="container" >
+            <div id="home" class="team" >
+                <h1>HOME</h1>
+                <div class="score"> <h2 id="scorehome">0</h2> </div>
+                <button class="plus1" onclick="plus1('home')">+ 1</button>
+                <button class="plus2" onclick="plus2('home')">+2</button>
+                <button class="plus3" onclick="plus3('home')">+3</button>
+            </div>
+            <div id="guest" class="team" >
+                <h1>GUEST</h1>
+                <div class="score"><h2 id="scoreguest">0</h2></div>
+                <button class="plus1" onclick="plus1('guest')">+ 1</button>
+                <button class="plus2" onclick="plus2('guest')">+2</button>
+                <button class="plus3" onclick="plus3('guest')">+3</button>
+            </div>
+        </div>
+        <script src="scoreboard.js"></script>
+    </body>
+
+</html>
